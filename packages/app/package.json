@@ -133,7 +133,7 @@
     "turndown-plugin-gfm": "^1.0.2",
     "use-sync-external-store": "^1.6.0",
     "yaml": "^2.8.4",
-    "zod": "^4.4.3",
+    "zod": "^4.6.6",
     "zustand": "^5.0.9"
   },
   "devDependencies": {
@@ -150,7 +150,7 @@
     "@vitest/browser-playwright": "^4.1.12",
     "@xterm/headless": "^6.1.0-beta.213",
     "dotenv": "^17.2.3",
-    "eas-cli": "^16.24.1",
+    "eas-cli": "^28.5.0",
     "esbuild": "0.28.1",
     "eslint": "^9.25.0",
     "eslint-config-expo": "~10.0.0",
@@ -163,7 +163,7 @@
     "typescript": "~5.9.2",
     "vitest": "^4.1.12",
     "wrangler": "^4.152.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "reanimated": {
     "staticFeatureFlags": {

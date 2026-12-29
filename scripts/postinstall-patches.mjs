@@ -34,6 +34,11 @@ const patchedPackages = [
     nodeModulesPath: "node_modules/react-native-svg",
     patchPrefix: "react-native-svg+",
   },
+  // decode-uri-component 0.5 (security fix) is ESM only; query-string 7 uses require().
+  {
+    nodeModulesPath: "node_modules/query-string",
+    patchPrefix: "query-string+",
+  },
   {
     nodeModulesPath: "node_modules/@mattermost/react-native-paste-input",
     patchPrefix: "@mattermost+react-native-paste-input+",
